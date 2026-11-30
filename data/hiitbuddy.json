@@ -1,12 +1,12 @@
 {
-  "commit": "a3e2f89152fcdfb4c04572e1629d21cf7d6c225f",
+  "commit": "c053cb7c001be6efea4859e63bc565a231799851",
   "metrics": [
     {
       "badge": true,
       "id": "branch-coverage",
       "kind": "percent",
       "label": "branch coverage",
-      "value": 79.42
+      "value": 79.71
     },
     {
       "badge": true,
@@ -20,7 +20,7 @@
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 2897
+      "value": 2902
     },
     {
       "badge": true,
@@ -31,5 +31,5 @@
     }
   ],
   "project": "hiitbuddy",
-  "timestamp": "2026-11-29T18:29:49Z"
+  "timestamp": "2026-11-30T16:19:28Z"
 }
