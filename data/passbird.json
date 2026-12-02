@@ -1,19 +1,19 @@
 {
-  "commit": "1d4a67c988da913df45c7226e2fca576d2fe850c",
+  "commit": "f64c9afb7efb07d28bfc9946fcb0b610736185bb",
   "metrics": [
     {
       "badge": true,
       "id": "branch-coverage",
       "kind": "percent",
       "label": "branch coverage",
-      "value": 86.07
+      "value": 86.14
     },
     {
       "badge": true,
       "id": "instruction-coverage",
       "kind": "percent",
       "label": "instr. coverage",
-      "value": 94.14
+      "value": 94.2
     },
     {
       "badge": true,
@@ -27,9 +27,9 @@
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 1131
+      "value": 1132
     }
   ],
   "project": "passbird",
-  "timestamp": "2026-12-02T09:29:30Z"
+  "timestamp": "2026-12-02T09:35:59Z"
 }
