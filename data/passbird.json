@@ -1,35 +1,35 @@
 {
-  "commit": "896ecae8555eb2c725ba3cc8a0ddd32ac6c4f5c6",
+  "commit": "69e6272a5002a7bf0eb73cda242e476e101df86d",
   "metrics": [
     {
       "badge": true,
       "id": "branch-coverage",
       "kind": "percent",
       "label": "branch coverage",
-      "value": 87.41
+      "value": 87.31
     },
     {
       "badge": true,
       "id": "instruction-coverage",
       "kind": "percent",
       "label": "instr. coverage",
-      "value": 93.62
+      "value": 93.61
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 12534
+      "value": 12548
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 1137
+      "value": 1140
     }
   ],
   "project": "passbird",
-  "timestamp": "2026-12-02T18:33:11Z"
+  "timestamp": "2026-12-02T19:20:10Z"
 }
