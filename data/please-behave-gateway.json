@@ -1,19 +1,19 @@
 {
-  "commit": "60e49b6d5446fda8d15266e42df2e6045fd41721",
+  "commit": "592aae74ff3cbc9c772f2f1ff35e45741598c5bd",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 89.22
+      "value": 88.78
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 1361
+      "value": 1366
     },
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "please-behave-gateway",
-  "timestamp": "2026-12-02T13:11:19Z"
+  "timestamp": "2026-12-02T19:17:01Z"
 }
