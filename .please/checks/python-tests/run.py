@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 
-def main():
+def main() -> int:
     suite = unittest.TestLoader().discover(str(Path.cwd() / "scripts"), "test_*.py")
     return 0 if unittest.TextTestRunner().run(suite).wasSuccessful() else 1
 
