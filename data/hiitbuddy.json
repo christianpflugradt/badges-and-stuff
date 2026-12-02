@@ -1,5 +1,5 @@
 {
-  "commit": "3a3b84226b9f79dee5b1418d547ddf92f4398a77",
+  "commit": "e81162f3f070fa31a045e228f937339ac773ffc7",
   "metrics": [
     {
       "badge": true,
@@ -13,14 +13,14 @@
       "id": "line-coverage",
       "kind": "percent",
       "label": "line coverage",
-      "value": 92.91
+      "value": 92.98
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 2902
+      "value": 3409
     },
     {
       "badge": true,
@@ -31,5 +31,5 @@
     }
   ],
   "project": "hiitbuddy",
-  "timestamp": "2026-12-02T11:02:12Z"
+  "timestamp": "2026-12-02T13:51:38Z"
 }
