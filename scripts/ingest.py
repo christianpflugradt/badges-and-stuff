@@ -35,12 +35,9 @@ class Payload(TypedDict):
 
 
 def validate_metric(raw_metric: object) -> str:
-    invalid_fields = "a metric needs exactly the fields id, label, value, kind and badge"
-    if not isinstance(raw_metric, dict):
-        raise ValueError(invalid_fields)
+    if not isinstance(raw_metric, dict) or set(cast("dict[object, object]", raw_metric)) != {"id", "label", "value", "kind", "badge"}:
+        raise ValueError("a metric needs exactly the fields id, label, value, kind and badge")
     metric = cast("dict[object, object]", raw_metric)
-    if set(metric) != {"id", "label", "value", "kind", "badge"}:
-        raise ValueError(invalid_fields)
     metric_id = metric["id"]
     if not isinstance(metric_id, str) or not NAME.match(metric_id):
         raise ValueError(f"invalid metric id: {metric_id!r}")
@@ -64,12 +61,9 @@ def validate_metric(raw_metric: object) -> str:
 
 
 def validate(raw_payload: object, projects: AbstractSet[str]) -> None:
-    invalid_fields = "the payload needs exactly the fields project, commit, timestamp and metrics"
-    if not isinstance(raw_payload, dict):
-        raise ValueError(invalid_fields)
+    if not isinstance(raw_payload, dict) or set(cast("dict[object, object]", raw_payload)) != {"project", "commit", "timestamp", "metrics"}:
+        raise ValueError("the payload needs exactly the fields project, commit, timestamp and metrics")
     payload = cast("dict[object, object]", raw_payload)
-    if set(payload) != {"project", "commit", "timestamp", "metrics"}:
-        raise ValueError(invalid_fields)
     project = payload["project"]
     if project not in projects:
         raise ValueError(f"unknown project: {project!r}")
@@ -79,13 +73,10 @@ def validate(raw_payload: object, projects: AbstractSet[str]) -> None:
     timestamp = payload["timestamp"]
     if not isinstance(timestamp, str) or not TIMESTAMP.match(timestamp):
         raise ValueError("timestamp must look like 2026-01-31T12:00:00Z")
-    invalid_metrics = f"metrics must hold 1 to {MAX_METRICS} entries"
     raw_metrics = payload["metrics"]
-    if not isinstance(raw_metrics, list):
-        raise ValueError(invalid_metrics)
+    if not isinstance(raw_metrics, list) or not 0 < len(cast("list[object]", raw_metrics)) <= MAX_METRICS:
+        raise ValueError(f"metrics must hold 1 to {MAX_METRICS} entries")
     metrics = cast("list[object]", raw_metrics)
-    if not 0 < len(metrics) <= MAX_METRICS:
-        raise ValueError(invalid_metrics)
     ids = [validate_metric(metric) for metric in metrics]
     if len(set(ids)) != len(ids):
         raise ValueError("metric ids must be unique")
