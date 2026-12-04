@@ -8,3 +8,4 @@ hiitbuddy
 please-behave-gateway
 please-behave-ledger
 please-behave-cockpit
+please-behave-github-collector
