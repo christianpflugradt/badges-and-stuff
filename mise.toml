@@ -24,10 +24,6 @@ run = [
   "basedpyright --warnings",
 ]
 
-[tasks.verify]
-description = "Run the deterministic Please Behave checks and stop at the first blocker"
-run = "please run --at pre-push --checks-only --fail-fast"
-
 [tasks.setup]
 description = "Prepare dependencies before Git hooks (none: the scripts use only the Python standard library)"
 run = "echo 'Nothing to prepare.'"
