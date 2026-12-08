@@ -1,28 +1,28 @@
 {
-  "commit": "c44d8f9af772b1581d74005db811c9c8ce431a2c",
+  "commit": "d15bd31b339a7e69ff02e8b3d95f7c680535155e",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 92.87
+      "value": 94.64
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 964
+      "value": 1230
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 11
+      "value": 15
     }
   ],
   "project": "please-behave-github-collector",
-  "timestamp": "2026-12-08T11:15:53Z"
+  "timestamp": "2026-12-08T22:26:08Z"
 }
