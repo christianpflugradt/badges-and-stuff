@@ -1,12 +1,12 @@
 {
-  "commit": "0a2e29b7a8a19fd2629c5732ec2ff2f782a67b3d",
+  "commit": "fe7cc732c89066ec2d7e20717ab05c39c66f0453",
   "metrics": [
     {
       "badge": true,
       "id": "backend-coverage",
       "kind": "percent",
       "label": "backend coverage",
-      "value": 91.51
+      "value": 91.52
     },
     {
       "badge": true,
@@ -45,5 +45,5 @@
     }
   ],
   "project": "pumpbuddy",
-  "timestamp": "2026-12-08T21:14:45Z"
+  "timestamp": "2026-12-08T23:30:07Z"
 }
