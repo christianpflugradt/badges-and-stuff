@@ -1,5 +1,5 @@
 {
-  "commit": "01db75730b4e3ad473ee91c8aba6e91a1c52cf75",
+  "commit": "b137ba2ea096e6522702b092e48b297585fa7511",
   "metrics": [
     {
       "badge": true,
@@ -27,7 +27,7 @@
       "id": "renderer-coverage",
       "kind": "percent",
       "label": "renderer coverage",
-      "value": 77.15
+      "value": 77.16
     },
     {
       "badge": true,
@@ -45,5 +45,5 @@
     }
   ],
   "project": "pumpbuddy",
-  "timestamp": "2026-12-09T08:55:01Z"
+  "timestamp": "2026-12-09T14:17:53Z"
 }
