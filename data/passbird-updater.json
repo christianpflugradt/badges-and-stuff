@@ -1,19 +1,19 @@
 {
-  "commit": "a565e53c74da879826cccec097b5d27269887adb",
+  "commit": "bc04c7f68085e9735eda34804eac1b46eb09b182",
   "metrics": [
     {
       "badge": true,
       "id": "branch-coverage",
       "kind": "percent",
       "label": "branch coverage",
-      "value": 85.9
+      "value": 85.46
     },
     {
       "badge": true,
       "id": "instruction-coverage",
       "kind": "percent",
       "label": "instr. coverage",
-      "value": 90
+      "value": 89.84
     },
     {
       "badge": true,
@@ -31,5 +31,5 @@
     }
   ],
   "project": "passbird-updater",
-  "timestamp": "2026-12-09T05:47:15Z"
+  "timestamp": "2026-12-09T11:06:23Z"
 }
