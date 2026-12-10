@@ -1,5 +1,5 @@
 {
-  "commit": "a212196c3d7c280da1fe29f933e5d489521b219b",
+  "commit": "0bff0207263040ece373d0b21c8523aa77627a88",
   "metrics": [
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "please-behave-github-collector",
-  "timestamp": "2026-12-10T18:23:38Z"
+  "timestamp": "2026-12-10T21:12:58Z"
 }
