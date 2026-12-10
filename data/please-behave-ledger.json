@@ -1,5 +1,5 @@
 {
-  "commit": "a45991c992f2be19f4655a9e2e1ef78f58a70f36",
+  "commit": "a14f7c1b8116fb2376b146388dcb7e467017ff81",
   "metrics": [
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "please-behave-ledger",
-  "timestamp": "2026-12-10T13:49:16Z"
+  "timestamp": "2026-12-10T14:31:49Z"
 }
