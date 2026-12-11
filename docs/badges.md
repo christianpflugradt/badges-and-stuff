@@ -6,7 +6,7 @@ Reference for the badges that projects show in their README.
 
 Group badges in rows, one Markdown paragraph per row, separated by a blank line:
 
-1. Project row: `build`, `release`, `license`.
+1. Project row: `build`, `audit`, `release`, `license`.
 2. One row per component: `tests`, `coverage`, `LOC`. A project with a single component has one such row.
 
 Projects that release several components together show one `release` badge.
@@ -24,6 +24,7 @@ Labels are lowercase and short; the label alone must be understandable.
 | Badge | Kind | Color |
 | --- | --- | --- |
 | `build` | GitHub status badge | GitHub's own |
+| `audit` | GitHub status badge of the `dependency-audit.yml` workflow | GitHub's own: green while the audit passes, which includes findings under an active suppression |
 | `release` | shields.io | shields.io's own, by version (blue, orange before 1.0.0) |
 | `license` | shields.io | `#3949ab` |
 | `tests` | `tests` | `#00897b` |
