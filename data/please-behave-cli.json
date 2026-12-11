@@ -1,5 +1,5 @@
 {
-  "commit": "b6d5c8d501053d35794cc3e091cf9376a2de599b",
+  "commit": "227199d5ec6e08c7146569c874baef028b5a410d",
   "metrics": [
     {
       "badge": true,
@@ -13,16 +13,16 @@
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 13220
+      "value": 13240
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 430
+      "value": 431
     }
   ],
   "project": "please-behave-cli",
-  "timestamp": "2026-12-11T11:07:26Z"
+  "timestamp": "2026-12-11T11:17:13Z"
 }
