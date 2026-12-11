@@ -10,11 +10,8 @@ include = [
 python = "3.15.2"
 
 [tasks.format]
-description = "Format Python and shell sources"
-run = [
-  "git ls-files -z --cached --others --exclude-standard '*.py' | xargs -0 ruff format",
-  "git ls-files -z --cached --others --exclude-standard '*.sh' | xargs -0 -r shfmt -w",
-]
+description = "Format Python sources"
+run = "git ls-files -z --cached --others --exclude-standard '*.py' | xargs -0 ruff format"
 
 [tasks.lint]
 description = "Format, then lint and type-check Python sources"
