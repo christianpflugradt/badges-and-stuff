@@ -1,12 +1,12 @@
 {
-  "commit": "1d8e1b99b5ef0fcf1c3183aeaf140229431b7e53",
+  "commit": "decdc828f584c6e1005ad34056acc657e2178544",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 94.68
+      "value": 94.75
     },
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "please-behave-gateway",
-  "timestamp": "2026-12-13T17:08:56Z"
+  "timestamp": "2026-12-13T17:39:41Z"
 }
