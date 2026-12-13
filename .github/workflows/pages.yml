@@ -9,28 +9,23 @@ permissions:
   contents: read
 
 jobs:
-  deploy:
-    name: Deploy
+  ingest:
+    name: Ingest
+    if: github.event_name == 'repository_dispatch'
     runs-on: ubuntu-26.04
-    timeout-minutes: 10
+    timeout-minutes: 5
     concurrency:
-      group: pages
+      group: ingest
       cancel-in-progress: false
-      queue: max
+      queue: max # Every payload must be stored, one after another.
     permissions:
       contents: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main # A queued run must start from the latest data, not from the commit of its trigger.
 
       - name: Store statistics payload
-        if: github.event_name == 'repository_dispatch'
         env:
           PAYLOAD: ${{ toJson(github.event.client_payload) }}
         run: |
@@ -47,6 +42,26 @@ jobs:
             git push
           fi
 
+  deploy:
+    name: Deploy
+    needs: ingest
+    if: ${{ !cancelled() && needs.ingest.result != 'failure' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    concurrency:
+      group: pages
+      cancel-in-progress: false # Cancelling a running deployment leaves Pages blocked. Without a queue, GitHub keeps one waiting run and drops older ones.
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main # The waiting run renders the data of every payload stored before it.
+
       - name: Render site
         run: python3 scripts/render.py
 
@@ -57,4 +72,14 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true # Pages sporadically rejects a deployment; the retry below covers it.
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
