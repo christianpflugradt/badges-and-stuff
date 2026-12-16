@@ -1,12 +1,12 @@
 {
-  "commit": "8c3b5e806a9d4c6bd369443fdb52998e7bb88530",
+  "commit": "26bedaf0d6ef24b1f8eea1a9fe04040b6f1d8d4f",
   "metrics": [
     {
       "badge": true,
       "id": "branch-coverage",
       "kind": "percent",
       "label": "branch coverage",
-      "value": 87.04
+      "value": 87.01
     },
     {
       "badge": true,
@@ -31,5 +31,5 @@
     }
   ],
   "project": "passbird",
-  "timestamp": "2026-12-16T07:44:50Z"
+  "timestamp": "2026-12-16T08:29:15Z"
 }
