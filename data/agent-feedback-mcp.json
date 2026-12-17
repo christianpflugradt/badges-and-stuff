@@ -1,28 +1,28 @@
 {
-  "commit": "7f4fd8c9493b1579a3d399c3700a02f93646a797",
+  "commit": "c8743acdca2970b7854b05bf4a5948ab43dd1534",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 92.87
+      "value": 92.88
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 2229
+      "value": 2358
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 67
+      "value": 72
     }
   ],
   "project": "agent-feedback-mcp",
-  "timestamp": "2026-12-17T12:08:36Z"
+  "timestamp": "2026-12-17T12:20:02Z"
 }
