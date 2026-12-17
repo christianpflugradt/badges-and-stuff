@@ -1,5 +1,5 @@
 {
-  "commit": "26922a4d12071d7b73abc1b8d0da333811ee69ee",
+  "commit": "bbfa01bfa8ca5a7e6959c0c941c475a2a0f69164",
   "metrics": [
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "why-mcp",
-  "timestamp": "2026-12-17T21:16:36Z"
+  "timestamp": "2026-12-17T21:49:20Z"
 }
