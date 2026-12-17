@@ -1,28 +1,28 @@
 {
-  "commit": "c7f728a73f9f2f2bf01ffdd3c0d7107c708ad2d2",
+  "commit": "1754c81532b5cb50d15009aca888d8180797762b",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 74.58
+      "value": 74.96
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 4895
+      "value": 4917
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 84
+      "value": 85
     }
   ],
   "project": "why-mcp",
-  "timestamp": "2026-12-17T10:54:11Z"
+  "timestamp": "2026-12-17T12:19:45Z"
 }
