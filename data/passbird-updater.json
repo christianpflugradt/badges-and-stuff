@@ -1,5 +1,5 @@
 {
-  "commit": "90e40d45d61d047bda213f3e8271c23efc7d96ca",
+  "commit": "90ba6116c178620530fe1629116a56dfa3120712",
   "metrics": [
     {
       "badge": true,
@@ -31,5 +31,5 @@
     }
   ],
   "project": "passbird-updater",
-  "timestamp": "2026-12-17T18:07:35Z"
+  "timestamp": "2026-12-17T20:06:24Z"
 }
