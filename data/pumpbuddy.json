@@ -1,5 +1,5 @@
 {
-  "commit": "12caeac86dd4a3aea66b66d5480476265168a561",
+  "commit": "5165ccdef5e3c716a55ec3160fde5407d6c39c13",
   "metrics": [
     {
       "badge": true,
@@ -27,23 +27,23 @@
       "id": "renderer-coverage",
       "kind": "percent",
       "label": "renderer coverage",
-      "value": 78.28
+      "value": 78.35
     },
     {
       "badge": true,
       "id": "renderer-loc",
       "kind": "loc",
       "label": "renderer LOC",
-      "value": 33216
+      "value": 33369
     },
     {
       "badge": true,
       "id": "renderer-tests",
       "kind": "tests",
       "label": "renderer tests",
-      "value": 850
+      "value": 854
     }
   ],
   "project": "pumpbuddy",
-  "timestamp": "2026-12-19T12:56:52Z"
+  "timestamp": "2026-12-19T13:07:08Z"
 }
