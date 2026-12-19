@@ -1,49 +1,49 @@
 {
-  "commit": "ce7dcccb7adcd1ae45eb563f9e167b6523e69793",
+  "commit": "5252ab6a328857851a0c0ffb37912e15b0387feb",
   "metrics": [
     {
       "badge": true,
       "id": "backend-coverage",
       "kind": "percent",
       "label": "backend coverage",
-      "value": 91.77
+      "value": 91.68
     },
     {
       "badge": true,
       "id": "backend-loc",
       "kind": "loc",
       "label": "backend LOC",
-      "value": 32967
+      "value": 32388
     },
     {
       "badge": true,
       "id": "backend-tests",
       "kind": "tests",
       "label": "backend tests",
-      "value": 613
+      "value": 602
     },
     {
       "badge": true,
       "id": "renderer-coverage",
       "kind": "percent",
       "label": "renderer coverage",
-      "value": 78.38
+      "value": 78.59
     },
     {
       "badge": true,
       "id": "renderer-loc",
       "kind": "loc",
       "label": "renderer LOC",
-      "value": 33434
+      "value": 33333
     },
     {
       "badge": true,
       "id": "renderer-tests",
       "kind": "tests",
       "label": "renderer tests",
-      "value": 860
+      "value": 857
     }
   ],
   "project": "pumpbuddy",
-  "timestamp": "2026-12-19T15:01:06Z"
+  "timestamp": "2026-12-19T15:44:19Z"
 }
