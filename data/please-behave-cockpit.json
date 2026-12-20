@@ -1,28 +1,28 @@
 {
-  "commit": "fccd1e6f508acbb385f6d14330a3f3d570f92949",
+  "commit": "969790ac11527a3959724ed6c0596105049c4788",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 95.98
+      "value": 95.93
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 27528
+      "value": 27627
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 1114
+      "value": 1116
     }
   ],
   "project": "please-behave-cockpit",
-  "timestamp": "2026-12-20T11:17:24Z"
+  "timestamp": "2026-12-20T11:24:06Z"
 }
