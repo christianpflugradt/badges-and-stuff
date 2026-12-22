@@ -1,19 +1,19 @@
 {
-  "commit": "70fb8007f50589061a959208c1d6b4007976fba2",
+  "commit": "2df424e06d99e2507ff84662dfb258d951819e7a",
   "metrics": [
     {
       "badge": true,
       "id": "backend-coverage",
       "kind": "percent",
       "label": "backend coverage",
-      "value": 91.68
+      "value": 91.72
     },
     {
       "badge": true,
       "id": "backend-loc",
       "kind": "loc",
       "label": "backend LOC",
-      "value": 32458
+      "value": 32453
     },
     {
       "badge": true,
@@ -45,5 +45,5 @@
     }
   ],
   "project": "pumpbuddy",
-  "timestamp": "2026-12-22T11:35:32Z"
+  "timestamp": "2026-12-22T11:57:57Z"
 }
