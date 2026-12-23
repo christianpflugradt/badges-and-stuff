@@ -1,5 +1,5 @@
 {
-  "commit": "24b0e437fceb30d2c7e8815d394f8bf509bd9a7f",
+  "commit": "40479bf7ae5b2583207924cbb217a36c0548b075",
   "metrics": [
     {
       "badge": true,
@@ -13,14 +13,14 @@
       "id": "backend-loc",
       "kind": "loc",
       "label": "backend LOC",
-      "value": 32483
+      "value": 32453
     },
     {
       "badge": true,
       "id": "backend-tests",
       "kind": "tests",
       "label": "backend tests",
-      "value": 609
+      "value": 607
     },
     {
       "badge": true,
@@ -45,5 +45,5 @@
     }
   ],
   "project": "pumpbuddy",
-  "timestamp": "2026-12-23T14:30:25Z"
+  "timestamp": "2026-12-23T14:36:52Z"
 }
