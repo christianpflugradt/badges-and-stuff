@@ -1,12 +1,12 @@
 {
-  "commit": "ea5881a3ae612549dc5c51d083412731209e2a0f",
+  "commit": "964a598cfa5fbd1d9c5cfcdeccc6fa3bad00441a",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 80.39
+      "value": 80.36
     },
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "why-mcp",
-  "timestamp": "2026-12-25T17:17:22Z"
+  "timestamp": "2026-12-25T17:50:50Z"
 }
