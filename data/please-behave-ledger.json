@@ -1,28 +1,28 @@
 {
-  "commit": "1f22c294f59cce376e23625cda8acc4550b2e3a9",
+  "commit": "f642cf77901d6d5d1b7ef913ec85310f6e819516",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 96.73
+      "value": 96.71
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 12007
+      "value": 11950
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 442
+      "value": 444
     }
   ],
   "project": "please-behave-ledger",
-  "timestamp": "2026-12-26T14:28:54Z"
+  "timestamp": "2026-12-26T15:20:07Z"
 }
