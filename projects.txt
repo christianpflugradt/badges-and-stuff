@@ -11,3 +11,5 @@ please-behave-cockpit
 please-behave-github-collector
 why-mcp
 agent-feedback-mcp
+homepage
+game-linus-and-the-great-unwashed
