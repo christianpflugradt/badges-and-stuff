@@ -13,3 +13,4 @@ why-mcp
 agent-feedback-mcp
 homepage
 game-linus-and-the-great-unwashed
+game-wan-wan-mochi
