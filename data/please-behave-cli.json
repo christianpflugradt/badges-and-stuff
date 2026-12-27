@@ -1,28 +1,28 @@
 {
-  "commit": "b86d819a8834cb0aeaf714498ce8a15e4bdbe10e",
+  "commit": "989485fabb1b9388cf7524b0eda16c76ee5f2406",
   "metrics": [
     {
       "badge": true,
       "id": "coverage",
       "kind": "percent",
       "label": "coverage",
-      "value": 91.48
+      "value": 91.59
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 15374
+      "value": 15547
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 483
+      "value": 489
     }
   ],
   "project": "please-behave-cli",
-  "timestamp": "2026-12-27T10:15:36Z"
+  "timestamp": "2026-12-27T11:25:33Z"
 }
