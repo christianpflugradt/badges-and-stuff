@@ -1,5 +1,5 @@
 {
-  "commit": "b5edbf0a72b4e436f954db74508cd215c8fc0bf2",
+  "commit": "c7a857a363cc2880a6695ce2382665f86aaf2867",
   "metrics": [
     {
       "badge": true,
@@ -24,5 +24,5 @@
     }
   ],
   "project": "please-behave-cli",
-  "timestamp": "2026-12-27T16:09:01Z"
+  "timestamp": "2026-12-28T01:18:35Z"
 }
