@@ -1,35 +1,35 @@
 {
-  "commit": "b1661944660194369657891b4708e4d0a5c8ed3c",
+  "commit": "ba519ec81a5e8c890fae0fb17525edaccc3d29ef",
   "metrics": [
     {
       "badge": true,
       "id": "branch-coverage",
       "kind": "percent",
       "label": "branch coverage",
-      "value": 45.15
+      "value": 45.12
     },
     {
       "badge": true,
       "id": "line-coverage",
       "kind": "percent",
       "label": "line coverage",
-      "value": 40.87
+      "value": 40.82
     },
     {
       "badge": true,
       "id": "loc",
       "kind": "loc",
       "label": "LOC",
-      "value": 123053
+      "value": 123164
     },
     {
       "badge": true,
       "id": "tests",
       "kind": "tests",
       "label": "tests",
-      "value": 1818
+      "value": 1820
     }
   ],
   "project": "game-linus-and-the-great-unwashed",
-  "timestamp": "2026-12-29T09:47:30Z"
+  "timestamp": "2026-12-29T10:23:31Z"
 }
