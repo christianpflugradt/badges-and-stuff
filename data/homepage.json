@@ -1,5 +1,5 @@
 {
-  "commit": "7f59f0c79e1e21e3bbb7751f337ffa770fca9586",
+  "commit": "2284430cb005ae73ab5362dbd9f42528474a3d9d",
   "metrics": [
     {
       "badge": true,
@@ -34,30 +34,30 @@
       "id": "site-branch-coverage",
       "kind": "percent",
       "label": "site branch coverage",
-      "value": 82.62
+      "value": 82.78
     },
     {
       "badge": true,
       "id": "site-line-coverage",
       "kind": "percent",
       "label": "site line coverage",
-      "value": 93.5
+      "value": 93.59
     },
     {
       "badge": true,
       "id": "site-loc",
       "kind": "loc",
       "label": "site LOC",
-      "value": 129771
+      "value": 129805
     },
     {
       "badge": true,
       "id": "site-tests",
       "kind": "tests",
       "label": "site tests",
-      "value": 2442
+      "value": 2446
     }
   ],
   "project": "homepage",
-  "timestamp": "2026-12-31T16:47:02Z"
+  "timestamp": "2026-12-31T21:05:24Z"
 }
