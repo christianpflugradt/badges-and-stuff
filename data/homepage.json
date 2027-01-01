@@ -1,63 +1,63 @@
 {
-  "commit": "a8fb36e2985f170388df463a30fdce4849649a76",
+  "commit": "9c86b54f2dae3258d2b8b681f7e8921ea0767c5e",
   "metrics": [
     {
       "badge": true,
       "id": "api-branch-coverage",
       "kind": "percent",
       "label": "api branch coverage",
-      "value": 95.86
+      "value": 95.85
     },
     {
       "badge": true,
       "id": "api-line-coverage",
       "kind": "percent",
       "label": "api line coverage",
-      "value": 99.5
+      "value": 99.48
     },
     {
       "badge": true,
       "id": "api-loc",
       "kind": "loc",
       "label": "api LOC",
-      "value": 3159
+      "value": 3244
     },
     {
       "badge": true,
       "id": "api-tests",
       "kind": "tests",
       "label": "api tests",
-      "value": 69
+      "value": 70
     },
     {
       "badge": true,
       "id": "site-branch-coverage",
       "kind": "percent",
       "label": "site branch coverage",
-      "value": 83.8
+      "value": 83.82
     },
     {
       "badge": true,
       "id": "site-line-coverage",
       "kind": "percent",
       "label": "site line coverage",
-      "value": 94.74
+      "value": 94.73
     },
     {
       "badge": true,
       "id": "site-loc",
       "kind": "loc",
       "label": "site LOC",
-      "value": 155447
+      "value": 155935
     },
     {
       "badge": true,
       "id": "site-tests",
       "kind": "tests",
       "label": "site tests",
-      "value": 2552
+      "value": 2571
     }
   ],
   "project": "homepage",
-  "timestamp": "2027-01-01T15:52:06Z"
+  "timestamp": "2027-01-01T19:37:28Z"
 }
